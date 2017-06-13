@@ -6,6 +6,8 @@
 
 ## Criando projeto
 
+`Obrigatoriamente o nome do projeto deve começar com uma letra`
+
 > new new nome-projeto
 
 ## Criando componente
