@@ -5,7 +5,7 @@ NPM
 TypeScript
 ```
 * [Instalando Node.JS](#installNodeJS)
-* [Instalando Typescript](#installTypeScriptJs)
+* [Instalando TypeScript](#installTypeScriptJs)
 
 ## Instalando Node.JS
 
