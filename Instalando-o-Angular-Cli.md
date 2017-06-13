@@ -1,6 +1,6 @@
 # Instalando o Angular Cli
 
-`Requer versões do Node.JS superior a 4.`
+`Requer versão do Node.JS superior a 4.`
 
 > npm install -g @angular/cli
 
