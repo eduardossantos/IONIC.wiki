@@ -6,7 +6,7 @@
 
 ## Criando projeto
 
-`Obrigatoriamente o nome do projeto deve começar com uma letra`
+`O nome do projeto deve começar com uma letra`
 
 > new new nome-projeto
 
