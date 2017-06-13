@@ -15,7 +15,13 @@ https://nodejs.org/en/ `-- Instalar a última versão de preferência`
 
 ## Instalando TypeScript
 
+Com o node instalado, abra o prompt de comando e digite o comando abaixo:
+
 > npm install -g typescript
+
+Caso esteja usando o MAC ou Linux, utilize:
+
+> sudo npm install -g typescript
 
 
 
