@@ -19,7 +19,7 @@ Com o node instalado, abra o prompt de comando e digite o comando abaixo:
 
 > npm install -g typescript
 
-Caso esteja usando o MAC ou Linux, utilize:
+Caso esteja usando MAC ou Linux utilize:
 
 > sudo npm install -g typescript
 
