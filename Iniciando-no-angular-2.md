@@ -4,11 +4,21 @@ Node.JS
 NPM
 TypeScript
 ```
-* [Instalando Node.js](#installNodeJs)
+* [Instalando Node.JS](#installNodeJS)
 * [Instalando Typescript](#installTypeScriptJs)
 
-## Instalando Node.js
-Site:https://nodejs.org/en/ -- Instalar a última versão de preferência
+## Instalando Node.JS
+
+https://nodejs.org/en/ `-- Instalar a última versão de preferência`
+
+> Lembrando que o NPM está incluso no Node.JS
+
+## Instalando TypeScript
+
+> npm install -g typescript
+
+
+
 
 
 
